@@ -119,7 +119,7 @@ isodate==0.7.2
 cached-property==2.0.1
 
 attrs==26.1.0
-zeep==4.3.3
+zeep==5.0.0
 pypanopto==0.3.2
 django-bootstrap5==26.4
 
